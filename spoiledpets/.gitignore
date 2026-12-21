@@ -1,0 +1,20 @@
+# Secrets & DB config
+public_html/config.php
+config.php
+.env
+.env.*
+*.sql
+sql/*.sql
+
+# Large zip backups & uploaded clinic files
+*.zip
+public_html/uploads/*
+!public_html/uploads/.gitkeep
+
+# Local editor/AI folders
+.claude/
+.sixth/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
